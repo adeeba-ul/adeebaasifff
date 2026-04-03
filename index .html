@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Invoice Table</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    background-color: #f1f2f6;
+    color: #555;
+    font-weight: bold;
+}
+
+td {
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* Zebra effect */
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* Status buttons */
+.status {
+    padding: 6px 12px;
+    border-radius: 5px;
+    color: white;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.progress {
+    background-color: #28a745;
+}
+
+.open {
+    background-color: #ffc107;
+    color: black;
+}
+
+.hold {
+    background-color: #dc3545;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<table>
+    <tr>
+        <th>INVOICE</th>
+        <th>CUSTOMER</th>
+        <th>SHIP</th>
+        <th>PRICE</th>
+        <th>PURCHASED PRICE</th>
+        <th>STATUS</th>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status progress">Progress</span></td>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status open">Open</span></td>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status hold">On hold</span></td>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status progress">Progress</span></td>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status hold">On hold</span></td>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status open">Open</span></td>
+    </tr>
+<tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status open">Open</span></td>
+    </tr>
+    <tr>
+        <td>1001</td>
+        <td>Mark Otto</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="progress">progress</span></td>
+    </tr>
+</table>
+</div>
+
+</body>
+</html>
